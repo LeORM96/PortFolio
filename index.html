@@ -1,780 +1,194 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="en" data-theme="light">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shahid Mulani</title>
-
-  <!--
-    - favicon
-  -->
-  <link rel="shortcut icon" href="./assets/images/shahid-rm.png" type="image/x-icon">
-
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
-    - google font link
-  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shahid Mulani — UI/UX design, software development and interactive product case studies.">
+  <meta name="theme-color" content="#f6f5f1">
+  <title>Shahid Mulani | Product Design & Development</title>
+  <link rel="icon" href="./assets/images/shahid-rm.png" type="image/png">
+  <script>
+    // Apply the preferred theme before painting, without persisting personal data.
+    try {
+      const stored = localStorage.getItem('portfolio-theme');
+      document.documentElement.dataset.theme = stored === 'dark' || stored === 'light' ? stored : 'light';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="./assets/css/portfolio.css">
+  <script defer src="./assets/js/portfolio.js"></script>
 </head>
-
 <body>
-
-  <!--
-    - #MAIN
-  -->
-
-  <main>
-
-    <!--
-      - #SIDEBAR
-    -->
-
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="./assets/images/shahid-rm.png" alt="Shahid Mulani" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Shahid Mulani">Shahid Mulani</h1>
-
-          <p class="title">Web-Designer | Programmer</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
-
-      </div>
-
-      <div class="sidebar-info_more">
-
-        <div class="separator"></div>
-
-        <ul class="contacts-list">
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-
-              <a href="mailto:shahidmulani64@gmail.com" class="contact-link">shahidmulani64@gmail.com</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">LinkedIn</p>
-
-              <a href="https://www.linkedin.com/in/shahid-raju-mulani-287b19291/" class="contact-link">Shahid Mulani</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="school-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">College</p>
-
-              <time datetime="1982-06-23">Walchand College Of Engineering, Sangli</time>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>WCOE, Sangli, Maharashtra, India</address>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-
-          <li class="social-item">
-            <a href="https://twitter.com/shahid_rm96" class="social-link" target="_blank">
-              <ion-icon name="logo-twitter"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="https://www.instagram.com/mugshot_9625/" class="social-link" target="_blank">
-              <ion-icon name="logo-instagram"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Shahid Mulani, home"><span class="brand-mark">S<span>M</span></span><span class="brand-name">Shahid <strong>Mulani</strong></span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#work" data-section="work">Work</a>
+        <a href="#about" data-section="about">About</a>
+        <a href="#resume" data-section="resume">Resume</a>
+        <a href="#contact" data-section="contact">Contact</a>
       </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text">
-          <p>
-            I'm Creative Web, Graphics and UI/UX Designer from Sangli, Maharashtra, Studying @Walchand College Of
-            Engineering, Sangli.
-            I enjoy
-            turning complex problems into simple, beautiful and intuitive designs.
-          </p>
-
-          <p>
-            My hobby is to build your website so that it is functional and user-friendly but at the same time
-            attractive.
-            Moreover, I
-            add personal touch to your product and make sure that is eye-catching and easy to use. My aim is to bring
-            across your
-            message and identity in the most creative way.
-          </p>
-        </section>
-
-
-        <!--
-          - service
-        -->
-
-        <section class="service">
-
-          <h3 class="h3 service-title">What i'm doing</h3>
-
-          <ul class="service-list">
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg
-                " alt="design icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web-design</h4>
-
-                <p class="service-item-text">
-                  The most modern and high-quality design made at a professional level.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web development</h4>
-
-                <p class="service-item-text">
-                  High-quality development of sites at the professional level.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-graphic.svg" alt="camera icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Graphic Designer</h4>
-
-                <p class="service-item-text">
-                  I create high-quality Graphics of related events.
-                </p>
-              </div>
-
-            </li>
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Astrophotography</h4>
-
-                <p class="service-item-text">
-                  I take photos of any Celestial Events happening in near by sky area.
-                </p>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-        <!--
-          - testimonials modal
-        -->
-
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-
-          </section>
-
-        </div>
-
-
-        <!--
-          - clients
-        -->
-
-        <section class="clients">
-
-          <h3 class="h3 clients-title">Clubs</h3>
-
-          <ul class="clients-list has-scrollbar">
-
-            <li class="clients-item">
-              <a href="https://gdscwce.vercel.app/" target="_blank">
-                <img src="./assets/images/logo-1-color.png" alt="client logo" style="padding-top: 55px;">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="https://www.acm.org/" target="_blank">
-                <img src="./assets/images/logo-2-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="https://www.wcesait.org/" target="_blank">
-                <img src="./assets/images/logo-3-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="https://www.wcewlug.org/" target="_blank">
-                <img src="./assets/images/logo-4-color.png" alt="client logo" style="padding-top: 45px;">
-              </a>
-            </li>
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Walchand College of Engineering, Sangli</h4>
-
-              <span>2023 — 2027</span>
-
-              <p class="timeline-text">
-                Pursuing a degree in B.Tech IT Dept
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Dr. D. Y. Patil Science Junior College</h4>
-
-              <span>2021 — 2023</span>
-
-              <p class="timeline-text">
-                Completed 11<sup>th</sup> & 12<sup>th</sup>
-                HSC Score — 65.67%
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Seventh-Day Adventist Higher Secondary School</h4>
-
-              <span>2008 — 2021</span>
-
-              <p class="timeline-text">
-                10<sup>th</sup> Marks — 80.6%
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="hourglass-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Experience</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Team Lead</h4>
-
-              <span>14 Feb — 24 Mar 2024</span>
-
-              <p class="timeline-text">
-                InnoMed —
-                Developed a Solution related to Health Care Domain.
-                InnoMed creates an Environment linking Patient, Doctor, Hospitals, etc.
-                Techs Used- HTML, CSS, BOOTSTRAP, JavaScript, FIGMA, MongoDB, Google API.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Web-Designer</h4>
-
-              <span>Aug 2023</span>
-
-              <p class="timeline-text">
-                HOTEL DEL LUNA —
-                Designed A website for 5 star rated Luxurious Hotel.
-                Techs Used- HTML, CSS, BOOTSTRAP, JavaScript.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Web-designer</h4>
-
-              <span>July 2023</span>
-              <p class="timeline-text">
-                KOLHAPUR TOURISM & BOOKING —
-                Designed A website which will help Tourist know more about the Kolhapur City and book hotels and tickets
-                online.
-                Techs Used- HTML, CSS, BOOTSTRAP, JavaScript.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Programmer</h4>
-
-              <span>July 2023</span>
-              <p class="timeline-text">
-                BANKING —
-                Developed a Banking application which allows user to Deposite, Withdraw, Check balance, Transfer Money.
-                This program was developed using CPP
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">My skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Project Management</h5>
-                <data value="95">95%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 95%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Graphic Design / Creativity</h5>
-                <data value="85">85%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 85%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">UI/UX Sense</h5>
-                <data value="90">90%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">BackEnd Scripting</h5>
-                <data value="30">30%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 30%;"></div>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web-design</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Applications</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web development</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web-design</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Applications</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web development</button>
-              </li>
-
-            </ul>
-
-          </div>
-
-          <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/Project-1.png" alt="InnoMed" loading="lazy" style="height: 145.94px;">
-                </figure>
-
-                <h3 class="project-title">InnoMed</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/Project-4.png" alt="Banking" loading="lazy" style="height: 145.94px;">
-                </figure>
-
-                <h3 class="project-title">Banking</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web-design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/Project-2.png" alt="Hotel Del Luna" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Hotel Del Luna</h3>
-
-                <p class="project-category">Web-design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web-design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/Project-3.png" alt="Kolhapur Tourism & Booking" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Kolhapur Tourism & Booking</h3>
-
-                <p class="project-category">Web-design</p>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d61101.068537946856!2d74.57546205519587!3d16.835442943727976!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc123acb3f31353%3A0xe153a4ef95643d58!2sSangli%20Miraj%20Kupwad%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1712037188010!5m2!1sen!2sin"
-              width="400" height="300" loading="lazy"></iframe>
-
-          </figure>
-        </section>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form action="#" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
-            </div>
-
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
-
-          </form>
-
-        </section>
-
-      </article>
-
+      <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Switch theme" hidden>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2" stroke-linecap="round"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M21 13a9 9 0 1 1-10-10 7 7 0 0 0 10 10Z" stroke-linejoin="round"/></svg>
+      </button>
+      <a class="header-contact" href="https://www.linkedin.com/in/shahid-raju-mulani-287b19291/" target="_blank" rel="noopener noreferrer">Connect <span aria-hidden="true">↗</span></a>
     </div>
+  </header>
 
+  <main id="main">
+    <!-- An editorial hero establishes the niche and makes selected work the first action. -->
+    <section class="hero wrap" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> Product design · Software development</div>
+        <h1 id="hero-title">Complex systems.<br> <span>Clear interfaces.</span></h1>
+        <p>I’m <strong>Shahid Mulani</strong>, a third-year Information Technology student designing useful digital experiences and bringing them to life with code.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="https://github.com/LeORM96" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-meta"><span> <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 18s6-5 6-10a6 6 0 1 0-12 0c0 5 6 10 6 10Z" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="8" r="2" stroke="currentColor" stroke-width="1.5"/></svg>Sangli, India</span><span><i></i> Open to paid internships</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Personal design identity">
+        <div class="visual-grid" aria-hidden="true"></div>
+        <div class="visual-top"><span>PROFILE / 01</span><span>DESIGN × ENGINEERING</span></div>
+        <figure class="portrait"><img src="./assets/images/shahid-rm.png" alt="Shahid RM, Limitless Design brand mark" width="320" height="320" fetchpriority="high"></figure>
+        <div class="visual-bottom"><div><span class="visual-kicker">BASED AT</span><strong>WCE, Sangli</strong></div><div><span class="visual-kicker">GRADUATION</span><strong>2028</strong></div></div>
+      </div>
+    </section>
+
+    <section id="work" class="work-section wrap" aria-labelledby="work-title">
+      <div class="section-head"><div><p class="eyebrow">01 / Selected work</p><h2 id="work-title">Design with purpose.</h2></div><p>From equipment lending to finance, each case study connects a real user flow to the system behind it.</p></div>
+      <div class="filters" aria-label="Filter projects" role="group" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">All projects</button>
+        <button type="button" data-filter="design" aria-pressed="false">UI/UX</button>
+        <button type="button" data-filter="web" aria-pressed="false">Web</button>
+        <button type="button" data-filter="analytics" aria-pressed="false">Analytics</button>
+        <button type="button" data-filter="iot" aria-pressed="false">IoT</button>
+        <span class="filter-count" role="status" aria-live="polite">6 projects</span>
+      </div>
+      <div class="project-grid" id="project-grid">
+        <!-- These original interface illustrations communicate the design systems without exposing user records. -->
+        <article class="project featured kitroom" data-categories="design web">
+          <div class="project-visual kitroom-visual">
+            <div class="visual-label"><span>01 / KITROOM</span><span>UI SYSTEM</span></div>
+            <div class="mock-window" aria-hidden="true">
+              <div class="mock-toolbar"><strong>KIT<span>ROOM</span></strong><span>Home&nbsp;&nbsp; Updates&nbsp;&nbsp; Notice</span><i></i></div>
+              <div class="kit-hero"><div><small>CAMPUS LENDING DESK</small><b>Find your next<br>project component.</b></div><span>↗</span></div>
+              <div class="mini-tabs"><span>All</span><span>Electronics</span><span>Modules</span><span>Sensors</span></div>
+              <div class="mini-products">
+                <div><span class="board board-a"><i></i><b></b></span><strong>ESP32</strong><small>Controller</small></div>
+                <div><span class="board board-b"><i></i><b></b></span><strong>Raspberry Pi</strong><small>IoT device</small></div>
+                <div><span class="board board-c"><i></i><b></b></span><strong>Sensor module</strong><small>Available</small></div>
+              </div>
+              <div class="mock-fab">✧</div><div class="mock-fab cart">▤</div>
+            </div>
+            <span class="illustration-note">Interface illustration</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span class="tag">Product design</span><span class="tag">Full stack</span><span class="live-marker"><i></i> Live project</span></div>
+            <h3>Kitroom</h3><p class="project-deck">A unified campus equipment booking and lending experience.</p>
+            <p>Students discover 211 catalog entries, build a borrowing cart, and get component recommendations. Faculty review, confirm handover and communicate in real time.</p>
+            <div class="project-facts"><div><span>Focus</span><strong>Role-based UX</strong></div><div><span>System</span><strong>React · FastAPI · Supabase</strong></div></div>
+            <details class="case-study"><summary>Read the design case study <span aria-hidden="true">+</span></summary>
+              <div class="case-content">
+                <h4>The problem</h4><p>Equipment borrowing has two different users: students need to find and request the right items, while faculty need enough context to approve and track handover.</p>
+                <h4>Design decisions</h4><ul><li>Borrowing follows familiar commerce patterns: searchable categories, a floating cart, one shared pickup period and a required purpose.</li><li>Faculty have a compact request queue, year filters, clear status, separate confirmation actions and a private notification feed.</li><li>A floating advisor sits above the cart; it matches report requirements to catalog availability and suggests parts without placing an order.</li><li>Light and technology-inspired dark themes retain the same visual hierarchy and navigation on desktop and mobile.</li></ul>
+                <h4>My role &amp; validation</h4><p>I defined the workflows and design direction, iterated the interface and tested the live flow and Windows database connection. Implementation used AI-assisted development; the deployed project is a portfolio application with simulated payments.</p>
+              </div>
+            </details>
+            <div class="project-links"><a href="https://kitroom-y6yz.onrender.com/" target="_blank" rel="noopener noreferrer" class="text-link">Live application <span aria-hidden="true">↗</span></a><small>Account access required</small></div>
+          </div>
+        </article>
+
+        <article class="project featured flow" data-categories="design web analytics">
+          <div class="project-visual flow-visual">
+            <div class="visual-label"><span>02 / FLOWFATHOM</span><span>FINANCE UI</span></div>
+            <div class="mock-window money-window" aria-hidden="true">
+              <div class="money-sidebar"><strong>F<span>✳</span></strong><i></i><i></i><i></i><i></i></div>
+              <div class="money-main">
+                <div class="money-header"><div><small>OVERVIEW</small><b>Cash flow</b></div><i>AI insights</i></div>
+                <div class="money-card"><small>ACCOUNT OVERVIEW</small><strong>••••  4821</strong><span>FlowFathom</span></div>
+                <div class="money-chart"><span>Cash forecast</span><svg viewBox="0 0 220 70" role="presentation" preserveAspectRatio="none"><path d="M0 20H220 M0 43H220 M0 64H220" stroke="#35564e" stroke-width=".6"/><path d="M0 52 C19 50 26 34 43 39 S76 53 95 29 S120 16 145 29 S192 14 220 9" fill="none" stroke="#a2e2bb" stroke-width="2.5"/><path d="M0 52 C20 50 34 38 50 43 S96 64 120 47 S156 26 180 41 S206 43 220 34" fill="none" stroke="#dcb980" stroke-width="1.7" stroke-dasharray="4 4"/></svg></div>
+                <div class="money-bottom"><i></i><i></i><i></i></div>
+              </div>
+            </div>
+            <span class="illustration-note">Interface illustration · fictional data</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span class="tag">Fintech UX</span><span class="tag">Data visualization</span><span class="live-marker"><i></i> Live project</span></div>
+            <h3>FlowFathom</h3><p class="project-deck">An AI-assisted cash-flow planning dashboard.</p>
+            <p>Make planned inflows and outflows understandable with account-level views, forecasts, what-if scenarios, and a cumulative overview.</p>
+            <div class="project-facts"><div><span>Focus</span><strong>Financial clarity</strong></div><div><span>System</span><strong>JavaScript · Gemini · Supabase</strong></div></div>
+            <details class="case-study"><summary>Read the design case study <span aria-hidden="true">+</span></summary>
+              <div class="case-content">
+                <h4>The problem</h4><p>Financial information needs to be readable at a glance without hiding the assumptions behind a forecast. Different accounts need separate views and a reliable aggregate.</p>
+                <h4>Design decisions</h4><ul><li>A deep evergreen and mint visual system distinguishes forecast trends; gold denotes scenario comparisons.</li><li>Account selection and card gestures synchronize the balance and account-specific graphs. Cumulative metrics sit below the individual overview.</li><li>Masked card information and Indian number formatting improve familiarity without asking for full card credentials.</li><li>Gemini provides explanatory insights while deterministic code calculates forecasts from entered amounts.</li></ul>
+                <h4>My role &amp; validation</h4><p>I specified the dashboard design, account and card interactions, light/dark themes and manual testing, with AI-assisted implementation. The application is for portfolio planning with sample or manually entered data, not real bank transfers.</p>
+              </div>
+            </details>
+            <div class="project-links"><a href="https://flowfathom.pages.dev/" target="_blank" rel="noopener noreferrer" class="text-link">Live application <span aria-hidden="true">↗</span></a><small>Account access required</small></div>
+          </div>
+        </article>
+
+        <article class="project compact pass" data-categories="design web">
+          <div class="compact-visual phone-visual"><div class="visual-label"><span>03 / PASSEASE</span><span>MOBILE UX</span></div><div class="phone-pair" aria-hidden="true"><div class="phone"><span>PASS<span> EASE</span></span><i></i><b>My bus pass</b><small>Student travel</small><div class="phone-pass"><i></i><i></i><i></i></div><div class="phone-line"></div><div class="phone-line"></div></div><div class="phone phone-two"><span>PASS<span> EASE</span></span><b>Apply for pass</b><div class="phone-line"></div><div class="phone-line"></div><div class="phone-line"></div><i class="phone-button">Continue</i></div></div><span class="illustration-note">Interface illustration</span></div>
+          <div class="project-body"><div class="project-meta"><span class="tag">Mobile UX</span><span class="tag">Team project</span></div><h3>PassEase</h3><p>Figma prototyping for a student bus-pass flow, with contributions to the React Native mobile app and Express API.</p><details class="case-study"><summary>Design approach <span aria-hidden="true">+</span></summary><div class="case-content"><p>My work focused on making the student journey clearer through the mobile prototype and contributing to the team implementation. The design distinguishes pass status, application steps and navigation.</p><p><strong>Stack:</strong> Figma, React Native, Expo, TypeScript, Node.js, Express, MongoDB.</p></div></details></div>
+        </article>
+        <article class="project compact desk" data-categories="design web analytics">
+          <div class="compact-visual desk-visual"><div class="visual-label"><span>04 / DESK</span><span>DECISION ANALYTICS</span></div><div class="rank-ui" aria-hidden="true"><div><small>CODAS / EDAS</small><strong>Decision rankings</strong></div><div class="rank-row"><span>01</span><b style="--bar:92%"></b><i>Rank 1</i></div><div class="rank-row"><span>02</span><b style="--bar:73%"></b><i>Rank 2</i></div><div class="rank-row"><span>03</span><b style="--bar:49%"></b><i>Rank 3</i></div><div class="rank-row"><span>04</span><b style="--bar:29%"></b><i>Rank 4</i></div></div><span class="illustration-note">Analytical concept illustration</span></div>
+          <div class="project-body"><div class="project-meta"><span class="tag">Data analytics</span><span class="tag">Web UI</span></div><h3>DESK</h3><p>Decision Evaluation &amp; Support Kit. Compares options with weighted criteria using CODAS and EDAS methods.</p><details class="case-study"><summary>Design approach <span aria-hidden="true">+</span></summary><div class="case-content"><p>The project makes decision-analysis output easier to interpret by presenting rankings and comparative visualizations alongside the underlying criteria.</p><p><strong>Stack:</strong> JavaScript, Bootstrap, Chart.js, Node.js, Express, PostgreSQL.</p></div></details></div>
+        </article>
+        <article class="project compact sensors" data-categories="iot web">
+          <div class="compact-visual ecg-visual"><div class="visual-label"><span>05 / ECG</span><span>SENSOR TELEMETRY</span></div><div class="wave-panel" aria-hidden="true"><small>SIGNAL VIEW</small><svg viewBox="0 0 300 110" preserveAspectRatio="none"><path d="M0 52h26l8-6 11 6h15l9 12 9-53 10 79 10-38h17l12-10 12 10h22l8-6 11 6h15l9 12 9-53 10 79 10-38h17l12-10 12 10h16" fill="none" stroke="#71e4d2" stroke-width="2.2" stroke-linejoin="round"/></svg></div><span class="illustration-note">Schematic waveform · not patient data</span></div>
+          <div class="project-body"><div class="project-meta"><span class="tag">IoT</span><span class="tag">Telemetry testing</span></div><h3>ECG Arrhythmia Prototype</h3><p>Bench-tested ECG signal acquisition, ADC clipping investigation and WebSocket telemetry to a web dashboard.</p><details class="case-study"><summary>Project details <span aria-hidden="true">+</span></summary><div class="case-content"><p>Worked with AD8232, ESP32 and Raspberry Pi; tested sensor readings and data transfer. This is a prototype, not a medical diagnostic product.</p></div></details></div>
+        </article>
+        <article class="project compact buses" data-categories="iot web">
+          <div class="compact-visual bus-visual"><div class="visual-label"><span>06 / SBMS</span><span>IOT DASHBOARD</span></div><div class="bus-map" aria-hidden="true"><svg viewBox="0 0 300 142"><g fill="none" stroke="#8da2ba" stroke-width="1.5" opacity=".5"><path d="M0 36H300M0 75H300M0 112H300M50 0V142M105 0V142M163 0V142M220 0V142M275 0V142"/></g><path d="M33 110H104V74H162V34H251" fill="none" stroke="#5973d0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="33" cy="110" r="8" fill="#fff" stroke="#5973d0" stroke-width="3"/><circle cx="251" cy="34" r="8" fill="#fff" stroke="#5973d0" stroke-width="3"/><g transform="translate(142 58)"><rect width="40" height="27" rx="5" fill="#243d75"/><path d="M7 7h26v7H7Z" fill="#dbeaff"/><circle cx="10" cy="25" r="4" fill="#263142"/><circle cx="30" cy="25" r="4" fill="#263142"/></g></svg></div><span class="illustration-note">Route schematic · illustrative</span></div>
+          <div class="project-body"><div class="project-meta"><span class="tag">IoT</span><span class="tag">Safety prototype</span></div><h3>Smart School Bus Safety System</h3><p>Tested ESP32 dashboard data flow and serial-log debugging for fingerprint recognition and door-control communication.</p><details class="case-study"><summary>Project details <span aria-hidden="true">+</span></summary><div class="case-content"><p>A Flask and React prototype with embedded telemetry. Bench work investigated the link between firmware events and dashboard status; physical door actuation was treated separately from software verification.</p></div></details></div>
+        </article>
+      </div>
+
+      <details class="archive">
+        <summary><span><strong>Earlier experiments</strong><small>Selected projects from my original portfolio.</small></span><span aria-hidden="true">+</span></summary>
+        <div class="archive-grid">
+          <figure><img src="./assets/images/Project-1.png" alt="InnoMed early healthcare interface" loading="lazy"><figcaption><strong>InnoMed</strong><span>Healthcare web concept · 2024</span></figcaption></figure>
+          <figure><img src="./assets/images/Project-2.png" alt="Hotel Del Luna website design" loading="lazy"><figcaption><strong>Hotel Del Luna</strong><span>Hospitality web design · 2023</span></figcaption></figure>
+          <figure><img src="./assets/images/Project-3.png" alt="Kolhapur tourism website design" loading="lazy"><figcaption><strong>Kolhapur Tourism</strong><span>Travel and booking concept · 2023</span></figcaption></figure>
+          <figure><img src="./assets/images/Project-4.png" alt="Early C++ banking application screenshot" loading="lazy"><figcaption><strong>Banking Application</strong><span>C++ programming exercise · 2023</span></figcaption></figure>
+        </div>
+      </details>
+    </section>
+
+    <!-- A practical capability statement, not arbitrary percentage-based skill ratings. -->
+    <section id="about" class="about-section" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div><p class="eyebrow">02 / About</p><h2 id="about-title">Design thinker.<br> Hands-on developer.</h2><p>I study Information Technology at Walchand College of Engineering, Sangli. My work spans interfaces, web applications, data analytics and embedded system prototypes.</p><p>I care about what a user needs to do next: clear hierarchy, thoughtful feedback, familiar interactions and layouts that work across devices.</p></div>
+        <div class="principles">
+          <div><span>01</span><div><h3>Start with the journey</h3><p>Understand the task, identify friction and shape the right user flow.</p></div></div>
+          <div><span>02</span><div><h3>Make the system legible</h3><p>Use structure, typography, accessible colors and feedback to help people act confidently.</p></div></div>
+          <div><span>03</span><div><h3>Build, test, iterate</h3><p>Connect design to implementation and use testing to refine the experience.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" class="resume-section wrap" aria-labelledby="resume-title">
+      <div class="section-head"><div><p class="eyebrow">03 / Resume overview</p><h2 id="resume-title">Skills &amp; experience.</h2></div><p>Design, engineering and data skills backed by campus and personal projects.</p></div>
+      <div class="resume-grid">
+        <div class="resume-card"><span class="eyebrow">Education</span><h3>Walchand College of Engineering</h3><p>B.Tech Information Technology · Third year · Expected 2028</p><hr><span class="eyebrow">Leadership</span><h3>TEDxWCE ’25</h3><p>Website development and animated red X spotlight feature.</p><h3>Microsoft Learn Student Ambassadors</h3><p>Assistant web developer and presenter; Azure virtual-machine deployment workshop.</p><h3>WCE Events &amp; Art Circle</h3><p>Event direction and multimedia design.</p></div>
+        <div class="resume-card skill-card"><span class="eyebrow">Toolkit</span>
+          <h3>UI / UX Design</h3><ul class="chips"><li>Figma</li><li>User flows</li><li>Wireframing</li><li>Prototyping</li><li>Responsive layouts</li></ul>
+          <h3>Web &amp; software</h3><ul class="chips"><li>React</li><li>React Native</li><li>TypeScript</li><li>JavaScript</li><li>Python</li><li>FastAPI</li><li>Node.js</li><li>SQL</li><li>Git</li></ul>
+          <h3>Analytics &amp; IoT</h3><ul class="chips"><li>Tableau</li><li>Power BI</li><li>PostgreSQL</li><li>Chart.js</li><li>ESP32</li><li>Raspberry Pi</li></ul>
+        </div>
+      </div>
+      <div class="achievements"><div><span>Winner</span><strong>SAIT Web Development Challenge</strong></div><div><span>Finalist</span><strong>ACM Hackathon · 2024</strong></div><div><span>200+</span><strong>DSA problems in C++</strong></div></div>
+    </section>
+
+    <section id="contact" class="contact-section wrap" aria-labelledby="contact-title">
+      <div class="contact-panel"><div><p class="eyebrow">04 / Contact</p><h2 id="contact-title">Let’s build something<br> worth using.</h2><p>Open to paid design and technology internships in India or remote.</p></div><div class="contact-actions"><a class="button contact-primary" href="https://www.linkedin.com/in/shahid-raju-mulani-287b19291/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a><a class="button contact-secondary" href="https://github.com/LeORM96" target="_blank" rel="noopener noreferrer">Explore GitHub <span aria-hidden="true">↗</span></a></div></div>
+    </section>
   </main>
-
-
-
-
-
-
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-
+  <footer class="wrap site-footer"><span>Shahid Mulani · Selected work &amp; portfolio</span><a href="#top">Back to top ↑</a></footer>
 </body>
-
 </html>
