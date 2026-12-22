@@ -166,3 +166,8 @@ p{color:var(--muted)}
   .portrait{max-width:136px;margin:8px auto;padding:8px;border-width:4px}
   .visual-bottom{padding-top:12px}
 }
+
+/* The custom illustrated avatar includes UI wireframes, code, and IoT equipment. */
+.portrait{max-width:262px;padding:0;background:#102126}
+.portrait img{object-fit:cover}
+@media(max-width:740px){.portrait{max-width:156px;padding:0}}
