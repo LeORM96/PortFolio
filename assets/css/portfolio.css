@@ -92,8 +92,10 @@ p{color:var(--muted)}
 .case-study{border-top:1px solid var(--line);margin-top:15px}
 .case-study summary{padding-top:13px;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.88rem;color:var(--accent);cursor:pointer;font-weight:750;min-height:44px}
 .case-study summary::-webkit-details-marker,.archive summary::-webkit-details-marker{display:none}
-.case-study summary>span,.archive summary>span:last-child{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--accent-soft);font-size:1.2rem;line-height:1;color:var(--accent);transition:transform .2s}
-.case-study[open] summary>span,.archive[open] summary>span:last-child{transform:rotate(45deg)}
+/* Geometric SVG strokes center the disclosure symbol independently of font metrics. */
+.expand-icon{flex:0 0 24px;display:flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--accent-soft);color:var(--accent);line-height:0;transition:transform .2s}
+.expand-icon svg{display:block;flex:none;width:14px;height:14px}
+.case-study[open]>summary>.expand-icon,.archive[open]>summary>.expand-icon{transform:rotate(45deg)}
 .case-content{padding-block:9px 6px;color:var(--muted)}
 .case-content h4{font-size:.91rem;color:var(--ink);margin-bottom:4px}
 .case-content p,.case-content li{font-size:.88rem;line-height:1.65;color:var(--muted)}
