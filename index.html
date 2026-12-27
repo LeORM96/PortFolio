@@ -14,7 +14,7 @@
       document.documentElement.dataset.theme = stored === 'dark' || stored === 'light' ? stored : 'light';
     } catch {}
   </script>
-  <link rel="stylesheet" href="./assets/css/portfolio.css?v=expand-icon-1">
+  <link rel="stylesheet" href="./assets/css/portfolio.css?v=analytics-ml-1">
   <script defer src="./assets/js/portfolio.js"></script>
 </head>
 <body>
@@ -58,18 +58,19 @@
     </section>
 
     <section id="work" class="work-section wrap" aria-labelledby="work-title">
-      <div class="section-head"><div><p class="eyebrow">01 / Selected work</p><h2 id="work-title">Design with purpose.</h2></div><p>From equipment lending to finance, each case study connects a real user flow to the system behind it.</p></div>
+      <div class="section-head"><div><p class="eyebrow">01 / Selected work</p><h2 id="work-title">Design with purpose.</h2></div><p>From equipment lending to finance, delivery analytics and explainable ML, each case study connects a real user flow to the system behind it.</p></div>
       <div class="filters" aria-label="Filter projects" role="group" hidden>
         <button type="button" data-filter="all" aria-pressed="true">All projects</button>
         <button type="button" data-filter="design" aria-pressed="false">UI/UX</button>
         <button type="button" data-filter="web" aria-pressed="false">Web</button>
         <button type="button" data-filter="analytics" aria-pressed="false">Analytics</button>
         <button type="button" data-filter="iot" aria-pressed="false">IoT</button>
-        <span class="filter-count" role="status" aria-live="polite">6 projects</span>
+        <button type="button" data-filter="ai" aria-pressed="false">AI / ML</button>
+        <span class="filter-count" role="status" aria-live="polite">8 projects</span>
       </div>
       <div class="project-grid" id="project-grid">
         <!-- These original interface illustrations communicate the design systems without exposing user records. -->
-        <article class="project featured kitroom" data-categories="design web">
+        <article class="project featured kitroom" data-categories="design web ai">
           <div class="project-visual kitroom-visual">
             <div class="visual-label"><span>01 / KITROOM</span><span>UI SYSTEM</span></div>
             <div class="mock-window" aria-hidden="true">
@@ -101,7 +102,7 @@
           </div>
         </article>
 
-        <article class="project featured flow" data-categories="design web analytics">
+        <article class="project featured flow" data-categories="design web analytics ai">
           <div class="project-visual flow-visual">
             <div class="visual-label"><span>02 / FLOWFATHOM</span><span>FINANCE UI</span></div>
             <div class="mock-window money-window" aria-hidden="true">
@@ -131,23 +132,80 @@
           </div>
         </article>
 
+        <article class="project featured olist" data-categories="design web analytics">
+          <div class="project-visual olist-visual">
+            <div class="visual-label"><span>03 / OLIST</span><span>DELIVERY ANALYTICS</span></div>
+            <div class="insight-window" aria-hidden="true">
+              <div class="insight-top"><strong>Delivery performance</strong><span>2016–2018</span></div>
+              <div class="insight-kpis"><div><small>ORDERS</small><b>99,441</b></div><div><small>ON TIME</small><b>93.23%</b></div><div><small>LATE DAYS</small><b>69,392</b></div></div>
+              <div class="insight-chart"><div><span>Late-order count</span><div class="insight-row"><small>SP</small><i style="--amount:100%"></i><b>1,820</b></div><div class="insight-row"><small>RJ</small><i style="--amount:82.14%"></i><b>1,495</b></div></div>
+              <div><span>Total days late</span><div class="insight-row"><small>SP</small><i style="--amount:75.02%"></i><b>15,166</b></div><div class="insight-row"><small>RJ</small><i style="--amount:100%"></i><b>20,216</b></div></div></div>
+            </div>
+            <span class="illustration-note">Historical Olist aggregates · CC BY-NC-SA 4.0</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span class="tag">Data analytics</span><span class="tag">Business intelligence</span><span class="live-marker"><i></i> Live project</span></div>
+            <h3>Olist Delivery Performance</h3><p class="project-deck">A data pipeline and interactive delivery-performance dashboard.</p>
+            <p>Analyzes 99,441 historical Brazilian e-commerce orders with cleaned SQL aggregates, delivery KPIs, monthly trends, state filters and anonymous seller comparisons.</p>
+            <div class="project-facts"><div><span>Focus</span><strong>Delivery KPI analysis</strong></div><div><span>System</span><strong>Python · SQL · JavaScript · Power BI</strong></div></div>
+            <details class="case-study"><summary>Read the analytics case study <span class="expand-icon" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" focusable="false"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></summary>
+              <div class="case-content">
+                <h4>Business question</h4><p>Which delivery destinations and time periods deserve closer investigation? A ranking by late-order count alone doesn't capture the total delay burden.</p>
+                <h4>Finding</h4><p>São Paulo had 1,820 late orders (4.49% of eligible orders); Rio de Janeiro had fewer, 1,495 (12.11%), but more total days late: 20,216 versus 15,166. Rio accounted for 29.1% of all late days. March 2018 alone accounted for 1,328 of 6,534 late orders.</p>
+                <h4>How to explore</h4><p>Compare SP and RJ, then filter March 2018. This points to places and periods worth investigating, not the cause of delays. The analysis excludes missing delivery dates from the eligible-order denominator.</p>
+                <h4>Validation &amp; data</h4><p>The public dashboard uses historical aggregates only, with anonymous seller labels. An editable five-page Power BI project was schema/model validated; Windows Desktop refresh and PBIX export remain pending. Source: <a class="text-link" href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce" target="_blank" rel="noopener noreferrer">Brazilian E-Commerce Public Dataset by Olist</a>, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>.</p>
+              </div>
+            </details>
+            <div class="project-links"><a href="https://leorm96.github.io/olist-delivery-demo/" target="_blank" rel="noopener noreferrer" class="text-link">Try demo · no account <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="project featured tracelens" data-categories="design web analytics ai">
+          <div class="project-visual tracelens-visual">
+            <div class="visual-label"><span>04 / TRACELENS</span><span>EXPLAINABLE ML</span></div>
+            <div class="trace-window" aria-hidden="true">
+              <div class="trace-sidebar"><b>TraceLens</b><i></i><i></i><i></i><span>ML LAB</span></div>
+              <div class="trace-main"><div class="trace-heading"><span class="trace-orb"></span><div><small>INVESTIGATION</small><strong>Where did the signal break?</strong></div></div>
+                <div class="trace-pipeline"><span>Device</span><span>Gateway</span><span>API</span><span>Browser</span></div>
+                <div class="trace-evidence"><small>LIKELY FAILURE</small><b>Sensor freezes</b><span>Supporting event IDs: e01 · e06 · e12</span></div>
+                <div class="trace-footer"><i></i><i></i><i></i><small>Replay fixture</small></div>
+              </div>
+            </div>
+            <span class="illustration-note">Interface illustration · synthetic incident</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span class="tag">Machine learning</span><span class="tag">Observability</span><span class="live-marker"><i></i> Live project</span></div>
+            <h3>TraceLens</h3><p class="project-deck">An open-source, evidence-first ML investigation lab.</p>
+            <p>Correlates synthetic device, gateway, API and browser events. A trained classifier suggests the likely failure layer, cites supporting event IDs and exports reproducible replay fixtures.</p>
+            <div class="project-facts"><div><span>Focus</span><strong>Explainable diagnosis</strong></div><div><span>System</span><strong>JavaScript · Bernoulli Naive Bayes · Node.js tests</strong></div></div>
+            <details class="case-study"><summary>Read the ML case study <span class="expand-icon" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" focusable="false"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></summary>
+              <div class="case-content">
+                <h4>Problem</h4><p>A stale dashboard can originate at the device, gateway, API or client. An investigation needs corroborating events rather than an unsupported prediction.</p>
+                <h4>Design &amp; evaluation</h4><p>The model learns from 400 labeled synthetic traces. Seven incident scenarios include incomplete evidence and overlapping faults; the evidence gate abstains when there is insufficient or conflicting support. Export a test fixture or remove cited events to inspect sensitivity.</p>
+                <h4>Result &amp; limitation</h4><p>245 of 245 held-out synthetic verdicts matched, including 70 expected abstentions; the deterministic rule baseline also matched 245 of 245. These are reproducibility checks on simulated patterns, not proof of real-world accuracy or superiority over rules.</p>
+              </div>
+            </details>
+            <div class="project-links"><a href="https://leorm96.github.io/TraceLens/" target="_blank" rel="noopener noreferrer" class="text-link">Try demo · no account <span aria-hidden="true">↗</span></a><a href="https://github.com/LeORM96/TraceLens" target="_blank" rel="noopener noreferrer" class="text-link">Open-source code <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+
         <article class="project compact pass" data-categories="design web">
-          <div class="compact-visual phone-visual"><div class="visual-label"><span>03 / PASSEASE</span><span>MOBILE UX</span></div><div class="phone-pair" aria-hidden="true"><div class="phone"><span>PASS<span> EASE</span></span><i></i><b>My bus pass</b><small>Student travel</small><div class="phone-pass"><i></i><i></i><i></i></div><div class="phone-line"></div><div class="phone-line"></div></div><div class="phone phone-two"><span>PASS<span> EASE</span></span><b>Apply for pass</b><div class="phone-line"></div><div class="phone-line"></div><div class="phone-line"></div><i class="phone-button">Continue</i></div></div><span class="illustration-note">Interface illustration</span></div>
+          <div class="compact-visual phone-visual"><div class="visual-label"><span>05 / PASSEASE</span><span>MOBILE UX</span></div><div class="phone-pair" aria-hidden="true"><div class="phone"><span>PASS<span> EASE</span></span><i></i><b>My bus pass</b><small>Student travel</small><div class="phone-pass"><i></i><i></i><i></i></div><div class="phone-line"></div><div class="phone-line"></div></div><div class="phone phone-two"><span>PASS<span> EASE</span></span><b>Apply for pass</b><div class="phone-line"></div><div class="phone-line"></div><div class="phone-line"></div><i class="phone-button">Continue</i></div></div><span class="illustration-note">Interface illustration</span></div>
           <div class="project-body"><div class="project-meta"><span class="tag">Mobile UX</span><span class="tag">Team project</span></div><h3>PassEase</h3><p>Figma prototyping for a student bus-pass flow, with contributions to the React Native mobile app and Express API.</p><details class="case-study"><summary>Design approach <span class="expand-icon" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" focusable="false"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></summary><div class="case-content"><p>My work focused on making the student journey clearer through the mobile prototype and contributing to the team implementation. The design distinguishes pass status, application steps and navigation.</p><p><strong>Stack:</strong> Figma, React Native, Expo, TypeScript, Node.js, Express, MongoDB.</p></div></details>
             <details class="case-study"><summary>PassEase Next · web rebuild <span class="expand-icon" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" focusable="false"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></summary><div class="case-content"><h4>From mobile concept to responsive web application</h4><p>The separate PassEase Next rebuild supports student registration, pass applications and renewals, authority approval, one-time boarding QR codes and real-time status updates.</p><p><strong>Stack:</strong> HTML, CSS, JavaScript, Python, FastAPI, Neon PostgreSQL, Server-Sent Events.</p><p>A functional transit-pass prototype, with no official transit or live payment integration.</p></div></details>
             <div class="project-links"><a href="https://passease-next.onrender.com/?demo=student" target="_blank" rel="noopener noreferrer" class="text-link">Try web demo · no account <span aria-hidden="true">↗</span></a><a href="https://passease-next.onrender.com/?demo=authority" target="_blank" rel="noopener noreferrer" class="text-link">Authority demo <span aria-hidden="true">↗</span></a><a href="https://passease-next.onrender.com/" target="_blank" rel="noopener noreferrer" class="text-link">Live app <span aria-hidden="true">↗</span></a></div>
           </div>
         </article>
         <article class="project compact desk" data-categories="design web analytics">
-          <div class="compact-visual desk-visual"><div class="visual-label"><span>04 / DESK</span><span>DECISION ANALYTICS</span></div><div class="rank-ui" aria-hidden="true"><div><small>CODAS / EDAS</small><strong>Decision rankings</strong></div><div class="rank-row"><span>01</span><b style="--bar:92%"></b><i>Rank 1</i></div><div class="rank-row"><span>02</span><b style="--bar:73%"></b><i>Rank 2</i></div><div class="rank-row"><span>03</span><b style="--bar:49%"></b><i>Rank 3</i></div><div class="rank-row"><span>04</span><b style="--bar:29%"></b><i>Rank 4</i></div></div><span class="illustration-note">Analytical concept illustration</span></div>
+          <div class="compact-visual desk-visual"><div class="visual-label"><span>06 / DESK</span><span>DECISION ANALYTICS</span></div><div class="rank-ui" aria-hidden="true"><div><small>CODAS / EDAS</small><strong>Decision rankings</strong></div><div class="rank-row"><span>01</span><b style="--bar:92%"></b><i>Rank 1</i></div><div class="rank-row"><span>02</span><b style="--bar:73%"></b><i>Rank 2</i></div><div class="rank-row"><span>03</span><b style="--bar:49%"></b><i>Rank 3</i></div><div class="rank-row"><span>04</span><b style="--bar:29%"></b><i>Rank 4</i></div></div><span class="illustration-note">Analytical concept illustration</span></div>
           <div class="project-body"><div class="project-meta"><span class="tag">Data analytics</span><span class="tag">Web UI</span></div><h3>DESK</h3><p>Decision Evaluation &amp; Support Kit. Compares alternatives using 31 decision methods, including CODAS and EDAS, with tiered access, interactive charts and reports.</p><details class="case-study"><summary>Design approach <span class="expand-icon" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" focusable="false"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></summary><div class="case-content"><p>The project makes decision-analysis output easier to interpret by presenting rankings and comparative visualizations alongside the underlying criteria.</p><p><strong>Stack:</strong> JavaScript, Bootstrap, Chart.js, Node.js, Express, Neon PostgreSQL, Render.</p></div></details><div class="project-links"><a href="https://desk-2otn.onrender.com/demo/researcher" target="_blank" rel="noopener noreferrer" class="text-link">Try demo · no account <span aria-hidden="true">↗</span></a><a href="https://desk-2otn.onrender.com/demo/free" target="_blank" rel="noopener noreferrer" class="text-link">Free demo <span aria-hidden="true">↗</span></a><a href="https://desk-2otn.onrender.com/" target="_blank" rel="noopener noreferrer" class="text-link">Live app <span aria-hidden="true">↗</span></a></div></div>
         </article>
         <article class="project compact sensors" data-categories="iot web">
-          <div class="compact-visual ecg-visual"><div class="visual-label"><span>05 / ECG</span><span>SENSOR TELEMETRY</span></div><div class="wave-panel" aria-hidden="true"><small>SIGNAL VIEW</small><svg viewBox="0 0 300 110" preserveAspectRatio="none"><path d="M0 52h26l8-6 11 6h15l9 12 9-53 10 79 10-38h17l12-10 12 10h22l8-6 11 6h15l9 12 9-53 10 79 10-38h17l12-10 12 10h16" fill="none" stroke="#71e4d2" stroke-width="2.2" stroke-linejoin="round"/></svg></div><span class="illustration-note">Schematic waveform · not patient data</span></div>
+          <div class="compact-visual ecg-visual"><div class="visual-label"><span>07 / ECG</span><span>SENSOR TELEMETRY</span></div><div class="wave-panel" aria-hidden="true"><small>SIGNAL VIEW</small><svg viewBox="0 0 300 110" preserveAspectRatio="none"><path d="M0 52h26l8-6 11 6h15l9 12 9-53 10 79 10-38h17l12-10 12 10h22l8-6 11 6h15l9 12 9-53 10 79 10-38h17l12-10 12 10h16" fill="none" stroke="#71e4d2" stroke-width="2.2" stroke-linejoin="round"/></svg></div><span class="illustration-note">Schematic waveform · not patient data</span></div>
           <div class="project-body"><div class="project-meta"><span class="tag">IoT</span><span class="tag">Telemetry testing</span></div><h3>ECG Arrhythmia Prototype</h3><p>Bench-tested ECG signal acquisition, ADC clipping investigation and WebSocket telemetry to a web dashboard.</p><details class="case-study"><summary>Project details <span class="expand-icon" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" focusable="false"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></summary><div class="case-content"><p>Worked with AD8232, ESP32 and Raspberry Pi; tested sensor readings and data transfer. This is a prototype, not a medical diagnostic product.</p></div></details></div>
         </article>
         <article class="project compact buses" data-categories="iot web">
-          <div class="compact-visual bus-visual"><div class="visual-label"><span>06 / SBMS</span><span>IOT DASHBOARD</span></div><div class="bus-map" aria-hidden="true"><svg viewBox="0 0 300 142"><g fill="none" stroke="#8da2ba" stroke-width="1.5" opacity=".5"><path d="M0 36H300M0 75H300M0 112H300M50 0V142M105 0V142M163 0V142M220 0V142M275 0V142"/></g><path d="M33 110H104V74H162V34H251" fill="none" stroke="#5973d0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="33" cy="110" r="8" fill="#fff" stroke="#5973d0" stroke-width="3"/><circle cx="251" cy="34" r="8" fill="#fff" stroke="#5973d0" stroke-width="3"/><g transform="translate(142 58)"><rect width="40" height="27" rx="5" fill="#243d75"/><path d="M7 7h26v7H7Z" fill="#dbeaff"/><circle cx="10" cy="25" r="4" fill="#263142"/><circle cx="30" cy="25" r="4" fill="#263142"/></g></svg></div><span class="illustration-note">Route schematic · illustrative</span></div>
+          <div class="compact-visual bus-visual"><div class="visual-label"><span>08 / SBMS</span><span>IOT DASHBOARD</span></div><div class="bus-map" aria-hidden="true"><svg viewBox="0 0 300 142"><g fill="none" stroke="#8da2ba" stroke-width="1.5" opacity=".5"><path d="M0 36H300M0 75H300M0 112H300M50 0V142M105 0V142M163 0V142M220 0V142M275 0V142"/></g><path d="M33 110H104V74H162V34H251" fill="none" stroke="#5973d0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="33" cy="110" r="8" fill="#fff" stroke="#5973d0" stroke-width="3"/><circle cx="251" cy="34" r="8" fill="#fff" stroke="#5973d0" stroke-width="3"/><g transform="translate(142 58)"><rect width="40" height="27" rx="5" fill="#243d75"/><path d="M7 7h26v7H7Z" fill="#dbeaff"/><circle cx="10" cy="25" r="4" fill="#263142"/><circle cx="30" cy="25" r="4" fill="#263142"/></g></svg></div><span class="illustration-note">Route schematic · illustrative</span></div>
           <div class="project-body"><div class="project-meta"><span class="tag">IoT</span><span class="tag">Safety prototype</span></div><h3>Smart School Bus Safety System</h3><p>Tested ESP32 dashboard data flow and serial-log debugging for fingerprint recognition and door-control communication.</p><details class="case-study"><summary>Project details <span class="expand-icon" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" focusable="false"><path d="M8 3v10M3 8h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span></summary><div class="case-content"><p>A Flask and React prototype with embedded telemetry. Bench work investigated the link between firmware events and dashboard status; physical door actuation was treated separately from software verification.</p></div></details></div>
         </article>
       </div>
