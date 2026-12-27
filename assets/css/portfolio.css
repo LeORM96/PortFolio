@@ -211,3 +211,11 @@ p{color:var(--muted)}
 .trace-evidence small{font:650 .47rem ui-monospace,monospace;color:#7252b4}.trace-evidence b{font-size:.78rem}.trace-evidence span{font-size:.53rem;color:#6b6489}
 .trace-footer{display:flex;gap:4px;align-items:center;margin-top:8px}.trace-footer i{height:6px;width:14px;border-radius:4px;background:#dcd5f1}.trace-footer small{margin-left:auto;background:#6852cf;color:#fff;border-radius:6px;padding:4px 6px;font-weight:600;font-size:.53rem}
 @media(max-width:380px){.insight-window,.trace-window{width:88%}.insight-chart{gap:6px}.insight-chart>div{padding:5px}.trace-sidebar{padding-inline:4px}.trace-main{padding:8px}.trace-pipeline span{font-size:.45rem}}
+
+/* A visible, accessible PDF download under the resume overview. */
+.resume-download{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-top:20px;padding:20px 23px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+.resume-download-copy strong{display:block;font-size:1.05rem;font-weight:760;color:var(--ink);margin-bottom:4px}
+.resume-download-copy p{font-size:.86rem;color:var(--muted);line-height:1.5;margin:0}
+.resume-download-button{flex:none;gap:12px;white-space:nowrap}
+.resume-download-button svg{flex:none;display:block}
+@media(max-width:620px){.resume-download{flex-direction:column;align-items:stretch;gap:14px;padding:18px}.resume-download-button{width:100%;white-space:normal;text-align:center}}
