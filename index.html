@@ -14,8 +14,9 @@
       document.documentElement.dataset.theme = stored === 'dark' || stored === 'light' ? stored : 'light';
     } catch {}
   </script>
-  <link rel="stylesheet" href="./assets/css/portfolio.css?v=graphic-design-1">
+  <link rel="stylesheet" href="./assets/css/portfolio.css?v=graphic-gallery-2">
   <script defer src="./assets/js/portfolio.js"></script>
+  <script defer src="./assets/js/graphic-gallery.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -224,121 +225,215 @@
       <section id="graphic-design" class="graphic-section" aria-labelledby="graphic-title">
         <div class="section-head graphic-head">
           <div><p class="eyebrow">01B / Visual communications</p><h2 id="graphic-title">Graphic Design.</h2></div>
-          <p>Ten selected social media and advertising concepts, from brand awareness to conversion-focused creative.</p>
+          <div class="graphic-head-copy"><p>Sixteen selected social media, brand and campus event artworks.</p><a class="graphic-jump" href="./graphics.html">Open graphics-only portfolio <span aria-hidden="true">↗</span></a></div>
         </div>
-        <p class="graphic-disclosure">AI-assisted web adaptations of Canva concept designs for fictional brands. These are portfolio explorations, not commissioned client work.</p>
-        <div class="graphic-grid" aria-label="Graphic design collection">
-          <figure class="graphic-card">
+        <p class="graphic-disclosure">AI-assisted graphic design portfolio explorations. Brand creatives are speculative designs for fictional brands; WCE artworks are unofficial student portfolio concepts based on public event information, not commissioned or official announcements.</p>
+        <div class="graphic-gallery" data-graphic-gallery>
+<div class="graphic-filters" role="group" aria-label="Filter artworks by category" hidden>
+<button type="button" data-graphic-filter="all" aria-pressed="true">All artworks</button>
+<button type="button" data-graphic-filter="commercial" aria-pressed="false">Brand &amp; product</button>
+<button type="button" data-graphic-filter="awareness" aria-pressed="false">Lifestyle &amp; awareness</button>
+<button type="button" data-graphic-filter="digital" aria-pressed="false">Digital &amp; education</button>
+<button type="button" data-graphic-filter="campus-tech" aria-pressed="false">Campus tech &amp; research</button>
+<button type="button" data-graphic-filter="campus-culture" aria-pressed="false">Campus culture &amp; sports</button>
+<button type="button" data-graphic-filter="recognition" aria-pressed="false">Alumni &amp; recognition</button>
+<span class="graphic-count" role="status" aria-live="polite">16 artworks</span>
+</div>
+<div class="graphic-grid" aria-label="Graphic design collection">
+<figure class="graphic-card" data-graphic-category="commercial">
             <a class="graphic-preview" href="./assets/graphics/studio-sable.svg" target="_blank" rel="noopener noreferrer" aria-label="View Studio Sable concept at full size">
               <img src="./assets/graphics/studio-sable.svg" width="1080" height="1350" alt="Studio Sable: A layer worth living in." loading="lazy" decoding="async">
               <span class="graphic-view"><span>View full design</span><span aria-hidden="true">↗</span></span>
             </a>
             <figcaption>
+              <p class="graphic-group-label">Brand &amp; product</p>
               <div class="graphic-caption-top"><span>01 / Fashion • Conversion</span><span class="tag">Spec concept</span></div>
               <h4>Studio Sable</h4>
               <p>An editorial outerwear campaign focused on product desire and exploration.</p>
             </figcaption>
           </figure>
-          <figure class="graphic-card">
+<figure class="graphic-card" data-graphic-category="commercial">
             <a class="graphic-preview" href="./assets/graphics/vela-rituals.svg" target="_blank" rel="noopener noreferrer" aria-label="View Vela Rituals concept at full size">
               <img src="./assets/graphics/vela-rituals.svg" width="1080" height="1350" alt="Vela Rituals: Make it a ritual." loading="lazy" decoding="async">
               <span class="graphic-view"><span>View full design</span><span aria-hidden="true">↗</span></span>
             </a>
             <figcaption>
+              <p class="graphic-group-label">Brand &amp; product</p>
               <div class="graphic-caption-top"><span>02 / Beauty • D2C</span><span class="tag">Spec concept</span></div>
               <h4>Vela Rituals</h4>
               <p>A product-first skincare concept with calm hierarchy and a discovery CTA.</p>
             </figcaption>
           </figure>
-          <figure class="graphic-card">
+<figure class="graphic-card" data-graphic-category="commercial">
             <a class="graphic-preview" href="./assets/graphics/second-serve.svg" target="_blank" rel="noopener noreferrer" aria-label="View The Second Serve concept at full size">
               <img src="./assets/graphics/second-serve.svg" width="1080" height="1350" alt="The Second Serve: Missed us?" loading="lazy" decoding="async">
               <span class="graphic-view"><span>View full design</span><span aria-hidden="true">↗</span></span>
             </a>
             <figcaption>
+              <p class="graphic-group-label">Brand &amp; product</p>
               <div class="graphic-caption-top"><span>03 / Food • Retention</span><span class="tag">Spec concept</span></div>
               <h4>The Second Serve</h4>
               <p>A re-engagement food campaign with a short order-again message.</p>
             </figcaption>
           </figure>
-          <figure class="graphic-card">
+<figure class="graphic-card" data-graphic-category="digital">
             <a class="graphic-preview" href="./assets/graphics/nextstep-academy.svg" target="_blank" rel="noopener noreferrer" aria-label="View NextStep Academy concept at full size">
               <img src="./assets/graphics/nextstep-academy.svg" width="1080" height="1350" alt="NextStep Academy: Ready for your next step?" loading="lazy" decoding="async">
               <span class="graphic-view"><span>View full design</span><span aria-hidden="true">↗</span></span>
             </a>
             <figcaption>
+              <p class="graphic-group-label">Digital &amp; education</p>
               <div class="graphic-caption-top"><span>04 / Education • Lead generation</span><span class="tag">Spec concept</span></div>
               <h4>NextStep Academy</h4>
               <p>A direct education campaign designed around a clear learning CTA.</p>
             </figcaption>
           </figure>
-          <figure class="graphic-card">
+<figure class="graphic-card" data-graphic-category="awareness">
             <a class="graphic-preview" href="./assets/graphics/ideas-to-impact.svg" target="_blank" rel="noopener noreferrer" aria-label="View Ideas to Impact concept at full size">
               <img src="./assets/graphics/ideas-to-impact.svg" width="1080" height="1350" alt="Ideas to Impact: Make them feel it." loading="lazy" decoding="async">
               <span class="graphic-view"><span>View full design</span><span aria-hidden="true">↗</span></span>
             </a>
             <figcaption>
+              <p class="graphic-group-label">Lifestyle &amp; awareness</p>
               <div class="graphic-caption-top"><span>05 / Agency • Brand awareness</span><span class="tag">Spec concept</span></div>
               <h4>Ideas to Impact</h4>
               <p>A graphic agency-awareness concept about strategy, storytelling and craft.</p>
             </figcaption>
           </figure>
-          <figure class="graphic-card">
+<figure class="graphic-card" data-graphic-category="commercial">
             <a class="graphic-preview" href="./assets/graphics/noon-roast.svg" target="_blank" rel="noopener noreferrer" aria-label="View Noon Roast concept at full size">
               <img src="./assets/graphics/noon-roast.svg" width="1080" height="1350" alt="Noon Roast: Slow mornings. Strong coffee." loading="lazy" decoding="async">
               <span class="graphic-view"><span>View full design</span><span aria-hidden="true">↗</span></span>
             </a>
             <figcaption>
+              <p class="graphic-group-label">Brand &amp; product</p>
               <div class="graphic-caption-top"><span>06 / Coffee • Lifestyle</span><span class="tag">Spec concept</span></div>
               <h4>Noon Roast</h4>
               <p>An everyday coffee brand awareness post, using warm editorial illustration.</p>
             </figcaption>
           </figure>
-          <figure class="graphic-card">
+<figure class="graphic-card" data-graphic-category="commercial">
             <a class="graphic-preview" href="./assets/graphics/loom-and-line.svg" target="_blank" rel="noopener noreferrer" aria-label="View Loom &amp; Line concept at full size">
               <img src="./assets/graphics/loom-and-line.svg" width="1080" height="1350" alt="Loom &amp; Line: Made to be felt." loading="lazy" decoding="async">
               <span class="graphic-view"><span>View full design</span><span aria-hidden="true">↗</span></span>
             </a>
             <figcaption>
+              <p class="graphic-group-label">Brand &amp; product</p>
               <div class="graphic-caption-top"><span>07 / Textile • Brand story</span><span class="tag">Spec concept</span></div>
               <h4>Loom &amp; Line</h4>
               <p>A textile and craft campaign celebrating texture and material.</p>
             </figcaption>
           </figure>
-          <figure class="graphic-card">
+<figure class="graphic-card" data-graphic-category="awareness">
             <a class="graphic-preview" href="./assets/graphics/pace-club.svg" target="_blank" rel="noopener noreferrer" aria-label="View Pace Club concept at full size">
               <img src="./assets/graphics/pace-club.svg" width="1080" height="1350" alt="Pace Club: Find your rhythm." loading="lazy" decoding="async">
               <span class="graphic-view"><span>View full design</span><span aria-hidden="true">↗</span></span>
             </a>
             <figcaption>
+              <p class="graphic-group-label">Lifestyle &amp; awareness</p>
               <div class="graphic-caption-top"><span>08 / Fitness • Lifestyle</span><span class="tag">Spec concept</span></div>
               <h4>Pace Club</h4>
               <p>An energetic fitness concept built around motion and bold typography.</p>
             </figcaption>
           </figure>
-          <figure class="graphic-card">
+<figure class="graphic-card" data-graphic-category="digital">
             <a class="graphic-preview" href="./assets/graphics/flowstate.svg" target="_blank" rel="noopener noreferrer" aria-label="View Flowstate concept at full size">
               <img src="./assets/graphics/flowstate.svg" width="1080" height="1350" alt="Flowstate: Less noise. More focus." loading="lazy" decoding="async">
               <span class="graphic-view"><span>View full design</span><span aria-hidden="true">↗</span></span>
             </a>
             <figcaption>
+              <p class="graphic-group-label">Digital &amp; education</p>
               <div class="graphic-caption-top"><span>09 / Digital product • Awareness</span><span class="tag">Spec concept</span></div>
               <h4>Flowstate</h4>
               <p>A minimal digital-product awareness concept with an interface-inspired hero.</p>
             </figcaption>
           </figure>
-          <figure class="graphic-card">
+<figure class="graphic-card" data-graphic-category="awareness">
             <a class="graphic-preview" href="./assets/graphics/field-notes.svg" target="_blank" rel="noopener noreferrer" aria-label="View Field Notes concept at full size">
               <img src="./assets/graphics/field-notes.svg" width="1080" height="1350" alt="Field Notes: Take the scenic route." loading="lazy" decoding="async">
               <span class="graphic-view"><span>View full design</span><span aria-hidden="true">↗</span></span>
             </a>
             <figcaption>
+              <p class="graphic-group-label">Lifestyle &amp; awareness</p>
               <div class="graphic-caption-top"><span>10 / Travel • Lifestyle</span><span class="tag">Spec concept</span></div>
               <h4>Field Notes</h4>
               <p>An illustrated travel campaign celebrating slower, intentional journeys.</p>
             </figcaption>
           </figure>
-        </div>
+<figure class="graphic-card" data-graphic-category="campus-tech">
+  <a class="graphic-preview" href="./assets/graphics/wce-hackathon-2027.webp" target="_blank" rel="noopener noreferrer" aria-label="View WCE Hackathon 2027 at full size">
+    <img src="./assets/graphics/wce-hackathon-2027.webp" width="1080" height="1350" alt="WCE Hackathon 2027 poster, 27 and 28 January 2027" loading="lazy" decoding="async">
+    <span class="graphic-view"><span>View full design</span><span aria-hidden="true">↗</span></span>
+  </a>
+  <figcaption>
+    <p class="graphic-group-label">Campus tech &amp; research</p>
+    <div class="graphic-caption-top"><span>11 / Technology • Hackathon</span><span class="tag">Unofficial concept</span></div>
+    <h4>WCE Hackathon 2027</h4>
+    <p>An energetic technical-event poster using a circuit-board motif and condensed display type.</p>
+  </figcaption>
+</figure>
+<figure class="graphic-card" data-graphic-category="campus-tech">
+  <a class="graphic-preview" href="./assets/graphics/walchand-imagine-cup-2027.webp" target="_blank" rel="noopener noreferrer" aria-label="View Walchand Imagine Cup 2027 at full size">
+    <img src="./assets/graphics/walchand-imagine-cup-2027.webp" width="1080" height="1350" alt="Walchand Imagine Cup 2027 poster, from idea to impact" loading="lazy" decoding="async">
+    <span class="graphic-view"><span>View full design</span><span aria-hidden="true">↗</span></span>
+  </a>
+  <figcaption>
+    <p class="graphic-group-label">Campus tech &amp; research</p>
+    <div class="graphic-caption-top"><span>12 / Innovation • Startup festival</span><span class="tag">Unofficial concept</span></div>
+    <h4>Walchand Imagine Cup 2027</h4>
+    <p>An innovation-event design with geometric motion, a bold headline and paired date blocks.</p>
+  </figcaption>
+</figure>
+<figure class="graphic-card" data-graphic-category="campus-tech">
+  <a class="graphic-preview" href="./assets/graphics/wce-technical-paper-competition.webp" target="_blank" rel="noopener noreferrer" aria-label="View Technical Paper Presentation at full size">
+    <img src="./assets/graphics/wce-technical-paper-competition.webp" width="1080" height="1350" alt="WCE state level technical paper presentation competition, 7 January 2027" loading="lazy" decoding="async">
+    <span class="graphic-view"><span>View full design</span><span aria-hidden="true">↗</span></span>
+  </a>
+  <figcaption>
+    <p class="graphic-group-label">Campus tech &amp; research</p>
+    <div class="graphic-caption-top"><span>13 / Academic • Research competition</span><span class="tag">Unofficial concept</span></div>
+    <h4>Technical Paper Presentation</h4>
+    <p>A Swiss-inspired academic poster with clear event and registration details and blueprint imagery.</p>
+  </figcaption>
+</figure>
+<figure class="graphic-card" data-graphic-category="recognition">
+  <a class="graphic-preview" href="./assets/graphics/walchand-gaurav-puraskar.webp" target="_blank" rel="noopener noreferrer" aria-label="View Walchand Gaurav Puraskar at full size">
+    <img src="./assets/graphics/walchand-gaurav-puraskar.webp" width="1080" height="1350" alt="Walchand Gaurav Puraskar poster, nominations close 10 January 2027" loading="lazy" decoding="async">
+    <span class="graphic-view"><span>View full design</span><span aria-hidden="true">↗</span></span>
+  </a>
+  <figcaption>
+    <p class="graphic-group-label">Alumni &amp; recognition</p>
+    <div class="graphic-caption-top"><span>14 / Alumni • Award nominations</span><span class="tag">Unofficial concept</span></div>
+    <h4>Walchand Gaurav Puraskar</h4>
+    <p>A refined burgundy-and-gold recognition poster using classical serif typography and a medallion motif.</p>
+  </figcaption>
+</figure>
+<figure class="graphic-card" data-graphic-category="campus-culture">
+  <a class="graphic-preview" href="./assets/graphics/wce-techno-cultural-fest.webp" target="_blank" rel="noopener noreferrer" aria-label="View WCE Techno-Cultural Fest at full size">
+    <img src="./assets/graphics/wce-techno-cultural-fest.webp" width="1080" height="1350" alt="Techno-Cultural Fest poster, where creativity meets engineering" loading="lazy" decoding="async">
+    <span class="graphic-view"><span>View full design</span><span aria-hidden="true">↗</span></span>
+  </a>
+  <figcaption>
+    <p class="graphic-group-label">Campus culture &amp; sports</p>
+    <div class="graphic-caption-top"><span>15 / Culture • Festival</span><span class="tag">Unofficial concept</span></div>
+    <h4>WCE Techno-Cultural Fest</h4>
+    <p>An expressive event design bringing music, drama and technology together through graphic symbols.</p>
+  </figcaption>
+</figure>
+<figure class="graphic-card" data-graphic-category="campus-culture">
+  <a class="graphic-preview" href="./assets/graphics/wce-annual-sports.webp" target="_blank" rel="noopener noreferrer" aria-label="View WCE Annual Sports at full size">
+    <img src="./assets/graphics/wce-annual-sports.webp" width="1080" height="1350" alt="Annual Sports poster, play with purpose" loading="lazy" decoding="async">
+    <span class="graphic-view"><span>View full design</span><span aria-hidden="true">↗</span></span>
+  </a>
+  <figcaption>
+    <p class="graphic-group-label">Campus culture &amp; sports</p>
+    <div class="graphic-caption-top"><span>16 / Sports • Event promotion</span><span class="tag">Unofficial concept</span></div>
+    <h4>WCE Annual Sports</h4>
+    <p>A bold sports poster using condensed italic lettering, track graphics and strong contrast.</p>
+  </figcaption>
+</figure>
+</div>
+</div>
       </section>
     </section>
 
